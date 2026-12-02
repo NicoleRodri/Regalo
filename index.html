@@ -1,0 +1,377 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ff5c9d">
+<title>¡Feliz Cumpleaños Eddy! 🎂</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #ff5c9d,
+        #ff9f43,
+        #ffcf56,
+        #8e72ff,
+        #36cfc9
+    );
+    background-size: 300% 300%;
+    animation: fondo 10s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+@keyframes fondo {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+.card {
+    position: relative;
+    z-index: 2;
+    max-width: 680px;
+    width: 100%;
+    padding: 40px 25px;
+    text-align: center;
+    border-radius: 35px;
+    background: rgba(255,255,255,0.94);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+    border: 6px solid white;
+    animation: entrada 1s ease;
+}
+
+@keyframes entrada {
+    from {
+        opacity: 0;
+        transform: translateY(50px) scale(.9);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.top-emoji {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+h1 {
+    color: #ff4384;
+    font-size: clamp(2rem, 7vw, 3.5rem);
+    font-weight: 900;
+    text-shadow: 2px 3px #ffe0ed;
+}
+
+.name {
+    color: #7046db;
+    font-size: clamp(3rem, 10vw, 5rem);
+    font-weight: 900;
+    margin: 10px 0;
+    animation: brillo 2s infinite;
+}
+
+@keyframes brillo {
+    50% {
+        text-shadow: 0 0 20px #ff9cc8;
+        transform: scale(1.04);
+    }
+}
+
+.subtitle {
+    font-size: 19px;
+    color: #ff8a27;
+    font-weight: bold;
+}
+
+.cake {
+    font-size: 105px;
+    margin: 20px 0;
+    animation: saltar 2s infinite;
+}
+
+@keyframes saltar {
+    0%,100% {transform: translateY(0);}
+    50% {transform: translateY(-15px);}
+}
+
+.message {
+    color: #48405c;
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 20px auto;
+    max-width: 520px;
+}
+
+.highlight {
+    color: #f04491;
+    font-weight: bold;
+}
+
+button {
+    background: linear-gradient(45deg,#ff4384,#ff9f43);
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    padding: 17px 30px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 7px 20px rgba(255,67,132,.3);
+    transition: .3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+#surprise {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 20px;
+    background: #fff0f7;
+    color: #7046db;
+    font-size: 19px;
+    line-height: 1.8;
+    animation: entrada .7s ease;
+}
+
+.signature {
+    margin-top: 25px;
+    color: #ff4384;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.footer {
+    margin-top: 20px;
+    color: #999;
+    font-size: 13px;
+}
+
+/* Globos flotantes */
+
+.balloon {
+    position: fixed;
+    bottom: -100px;
+    z-index: 1;
+    font-size: 45px;
+    pointer-events: none;
+    animation: volar linear forwards;
+}
+
+@keyframes volar {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-120vh) rotate(35deg);
+        opacity: 0;
+    }
+}
+
+@media(max-width:480px) {
+    .card {
+        padding: 30px 18px;
+    }
+
+    .message {
+        font-size: 16px;
+    }
+
+    .cake {
+        font-size: 85px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="top-emoji">🎉 🎈 🎊 🎈 🎉</div>
+
+    <h1>¡Feliz Cumpleaños!</h1>
+
+    <div class="name">EDDY</div>
+
+    <p class="subtitle">
+        ¡Hoy celebramos a alguien especial! 🥳
+    </p>
+
+    <div class="cake">🎂</div>
+
+    <div class="message">
+
+        Hoy es un día para celebrar la vida,
+        compartir sonrisas y agradecer por tener
+        personas especiales en nuestro equipo.
+
+        <br><br>
+
+        Que este nuevo año esté lleno de
+        <span class="highlight">
+        éxitos, salud, felicidad, aventuras
+        </span>
+        y muchas oportunidades para cumplir tus sueños.
+
+        <br><br>
+
+        Que nunca te falten motivos para sonreír,
+        proyectos que te apasionen y personas
+        que hagan tus días más felices.
+
+        <br><br>
+
+        ¡Disfruta muchísimo tu día! 🎁
+
+    </div>
+
+    <button onclick="sorpresa()">
+        🎁 ¡Haz clic para descubrir tu sorpresa!
+    </button>
+
+    <div id="surprise">
+
+        🎊 ¡¡¡SORPRESA, EDDY!!! 🎊
+
+        <br><br>
+
+        Hoy queremos desearte un cumpleaños
+        espectacular.
+
+        Que todos tus deseos se hagan realidad
+        y que sigas cosechando muchos éxitos
+        tanto en lo personal como en lo profesional.
+
+        <br><br>
+
+        <strong>
+        ¡Un fuerte abrazo y que vengan
+        muchos años más de alegrías!
+        ❤️🥳
+        </strong>
+
+        <div class="signature">
+            Con mucho cariño,<br>
+            Tus compañeros de trabajo ❤️
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Hecho con mucho cariño especialmente para Eddy 💖
+    </div>
+
+</div>
+
+<script>
+
+// Globos animados
+const emojis = [
+    "🎈", "🎈", "🎊", "🎉",
+    "💖", "⭐", "🎁", "✨"
+];
+
+function crearGlobo() {
+
+    const globo = document.createElement("div");
+
+    globo.className = "balloon";
+
+    globo.textContent =
+        emojis[Math.floor(Math.random() * emojis.length)];
+
+    globo.style.left = Math.random() * 100 + "vw";
+
+    globo.style.animationDuration =
+        (6 + Math.random() * 6) + "s";
+
+    globo.style.fontSize =
+        (25 + Math.random() * 30) + "px";
+
+    document.body.appendChild(globo);
+
+    setTimeout(() => globo.remove(), 13000);
+}
+
+setInterval(crearGlobo, 450);
+
+
+// Sorpresa de cumpleaños
+function sorpresa() {
+
+    const mensaje = document.getElementById("surprise");
+
+    mensaje.style.display = "block";
+
+    // Evitar repetir la lluvia de confeti
+    if (mensaje.dataset.activado === "true") {
+        return;
+    }
+
+    mensaje.dataset.activado = "true";
+
+    // Lluvia de confeti
+    for (let i = 0; i < 90; i++) {
+
+        const confeti = document.createElement("div");
+
+        const figuras = [
+            "🎉", "🎊", "✨", "💖", "⭐", "🥳"
+        ];
+
+        confeti.textContent =
+            figuras[Math.floor(Math.random() * figuras.length)];
+
+        confeti.style.position = "fixed";
+        confeti.style.left = Math.random() * 100 + "vw";
+        confeti.style.top = "-40px";
+        confeti.style.fontSize = "25px";
+        confeti.style.zIndex = "10";
+        confeti.style.pointerEvents = "none";
+
+        document.body.appendChild(confeti);
+
+        const duracion = 2000 + Math.random() * 3000;
+
+        confeti.animate([
+            {
+                transform: "translateY(0) rotate(0deg)",
+                opacity: 1
+            },
+            {
+                transform:
+                    `translateY(110vh) rotate(${Math.random()*720}deg)`,
+                opacity: 0
+            }
+        ], {
+            duration: duracion,
+            easing: "ease-in"
+        });
+
+        setTimeout(() => confeti.remove(), duracion);
+    }
+}
+
+</script>
+
+</body>
+</html>
